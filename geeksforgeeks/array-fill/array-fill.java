@@ -5,7 +5,6 @@ class Solution {
            
            arr [i] = k ;
           
-            
         }
     }
 }
